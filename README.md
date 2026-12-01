@@ -3,7 +3,7 @@
 Barra negra con letras e íconos blancos, menú de apagado y selector de fondos con wofi
 (se cierran con clic afuera o Esc), indicadores de red (cable/wifi), volumen y brillo.
 
-## Instalar en otra computadora (Arch Linux)
+## Instalar
 
     git clone <este repo> ~/dotfiles   # o copia la carpeta
     ~/dotfiles/install.sh
